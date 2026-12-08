@@ -1,4 +1,4 @@
-# QMute
+# QMute (Quick Mute)
 
 A tiny Windows tray app that mutes your microphone with a single key, or allows push to talk functions.
 
